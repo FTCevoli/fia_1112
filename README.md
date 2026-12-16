@@ -3,7 +3,6 @@
 8 bài tập forencis trong một tuần lễ của LTK ./.
 # CTF Digital Forensics Write-ups (`fia_1112`)
 
-## Danh sách Write-ups
 
 | STT | Tên thử thách | Tài liệu hướng dẫn |
 | :--- | :--- | :--- |
