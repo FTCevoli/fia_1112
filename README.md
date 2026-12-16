@@ -10,10 +10,10 @@
 | 02 | **Binary Digit** | [Xem write-up](./binary_degit.md) |
 | 03 | **Disko 1** | [Xem write-up](./disko1.md) |
 | 04 | **Flag in Flame** | [Xem write-up](./flag_in_flame.md) |
-| 05 | **Forensic Git 0** | [Xem write-up](./forensic_git_0.md) |
-| 06 | **Forensic Timeline 0** | [Xem write-up](./forensic_time_line0.md) |
+| 05 (Medium) | **Forensic Git 0** | [Xem write-up](./forensic_git_0.md) |
+| 06 (Medium) | **Forensic Timeline 0** | [Xem write-up](./forensic_time_line0.md) |
 | 07 | **Red Red Red** | [Xem write-up](./red%20red%20red.md) |
-| 07 | **Riddle Registry** | [Xem write-up](./Riddle_Registry.md) |
+| 08 | **Riddle Registry** | [Xem write-up](./Riddle_Registry.md) |
 
 
 
