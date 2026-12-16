@@ -13,5 +13,7 @@
 | 05 | **Forensic Git 0** | [Xem write-up](./forensic_git_0.md) |
 | 06 | **Forensic Timeline 0** | [Xem write-up](./forensic_time_line0.md) |
 | 07 | **Red Red Red** | [Xem write-up](./red%20red%20red.md) |
+| 07 | **Riddle Registry** | [Xem write-up](./Riddle_Registry.md) |
+
 
 
